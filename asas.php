@@ -21,4 +21,4 @@ function naikkan(int &$n, int $bonus = 5): void
 }
 
 $a = 70; echo 'tambah(): ' . tambah($a) . ", a = $a<br>";  // 75, a = 70
-naikkan($a); echo "naikkan(): a = $a<br>" // a = 75
+naikkan($a); echo "naikkan(): a = $a<br>"; // a = 75

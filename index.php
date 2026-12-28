@@ -32,6 +32,7 @@ href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
                     <?php endforeach; ?>  
                 </tbody>  
             </table>  
+            <p class="fw-bold">Jumlah Yuran: <?= formatRinggit(totalFee($workshops)) ?></p>
         </div>  
     </main>  
 </body>  
